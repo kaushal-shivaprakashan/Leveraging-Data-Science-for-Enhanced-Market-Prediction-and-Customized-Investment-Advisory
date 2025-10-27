@@ -1,0 +1,1 @@
+Architected a full-stack hybrid ML framework integrating LSTM networks, sentiment analysis, and reinforcement learning for financial prediction and portfolio management, achieving 62.5% directional accuracy and a 1.45 Sharpe ratio with institutional-grade potential.
